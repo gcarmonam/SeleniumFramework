@@ -32,6 +32,10 @@ Antes de ejecutar el proyecto, debes cumplir con los siguientes requisitos:
 6) Clonar proyecto base desde
    [repositorio github](https://github.com/gcarmonam/SeleniumFramework)
 
+## ESTRUCTURA DEL PROYECTO <a name="ejecutartest"></a> ##
+
+Este proyecto cuenta con un framework basado en page object, features y steps definitions.
+
 
 
 

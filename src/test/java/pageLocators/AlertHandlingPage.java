@@ -37,7 +37,7 @@ public class AlertHandlingPage {
     public void btnPrompt(){
         btnShowPrompt.click();
     }
-
+  
     public void btnTrigger(){
         btnVisTrigger.click();
     }
