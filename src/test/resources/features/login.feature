@@ -9,4 +9,4 @@ Feature: Login functionality
 
     Examples:
     |username|password|
-    |admin   |admin   |
+    |admin  |admin   |

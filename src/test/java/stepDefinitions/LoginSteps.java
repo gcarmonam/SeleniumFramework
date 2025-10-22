@@ -4,6 +4,7 @@ import com.aventstack.extentreports.ExtentTest;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import utils.DriverFactory;
+import utils.ExtentTestManager;
 import utils.ReportManager;
 import utils.Utilities;
 
@@ -16,6 +17,7 @@ public class LoginSteps extends DriverFactory {
 
     @When("the user enters a valid {string} and {string}")
     public void the_user_enters_a_valid_and(String user, String pass) {
+        ExtentTestManager.getTest().info("When the user enters: " + user + " / " + pass);
         loginPage.txtUser(user);
         loginPage.txtPass(pass);
     }
